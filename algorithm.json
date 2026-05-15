@@ -5,16 +5,18 @@
   "author": "iniestarchen",
   "license": "Apache-2.0",
   "description": "One first-order Trotter step simulating the 1D transverse-field Ising model on 4 qubits.",
+  "owner": "openqc",
+  "scope": "catalog",
+  "access": "open",
+  "implementation_mode": "catalog_synced",
   "industries": [
-    "materials",
-    "chemistry"
+    "materials"
   ],
   "techniques": [
-    "gate",
     "analog"
   ],
   "difficulty": "advanced",
-  "computation_model": "gate",
+  "computation_model": "analog",
   "algorithm_type": "circuit",
   "qubit_count": 4,
   "tags": [
@@ -23,9 +25,10 @@
     "hamiltonian-simulation",
     "condensed-matter"
   ],
-  "access": "open",
-  "source": "official",
   "metadata": {
     "year_introduced": 1996
-  }
+  },
+  "circuit_qasm_path": "circuit.qasm",
+  "template_path": "template.py",
+  "status": "available"
 }
